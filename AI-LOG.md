@@ -1,7 +1,8 @@
 # 1. Which AI tool and model did you use?
 I have used:
- AI tool: OpenCode
- AI model: DeepSeek V4.1 Flash 1214
+ AI tool: OpenCode,
+ AI model: DeepSeek V4.1 Flash 1214,
+ 
  Hugging Face link:  https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
 
 
