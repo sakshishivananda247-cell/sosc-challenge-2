@@ -1,5 +1,9 @@
 # Open Source Setup Checker
 
+## Problem
+
+Beginners often struggle to set up unfamiliar open-source GitHub projects because they do not know which development tools, dependencies, configuration files, or setup commands are required.
+
 Open Source Setup Checker is a beginner-friendly local web app that helps you
 understand and set up a public GitHub project. Paste a repository URL and the
 app will:
@@ -104,12 +108,44 @@ to open.
 
 ### macOS or Linux
 
+1. Open the GitHub repository:
+   https://github.com/sakshishivananda247-cell/sosc-challenge-2
+
+2. Click the green **Code** button and select **Download ZIP**.
+
+3. Extract the downloaded ZIP file.
+
+4. Open Terminal and navigate to the extracted `sosc-challenge-2` folder. For example:
+
+   ```bash
+   cd /path/to/sosc-challenge-2
+   ```
+
+5. Check that Python 3.11 or newer is installed:
+
+   ```bash
+   python3 --version
+   ```
+
+6. Start the local web app:
+
+   ```bash
+   python3 app.py
+   ```
+
+7. Open this address in your browser:
+
+   <http://127.0.0.1:8000>
+
+Keep Terminal open while using the app. Press `Ctrl+C` to stop the server.
+
+If port 8000 is already in use, run:
+
 ```bash
-python3 app.py
+python3 app.py 8001
 ```
 
-Then open <http://127.0.0.1:8000>. Use `python3 app.py 8001` if port 8000 is
-busy.
+Then open <http://127.0.0.1:8001>.
 
 ## Use the app
 
