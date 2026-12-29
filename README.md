@@ -34,11 +34,20 @@ tool-checking code.
 
 ## Run on Windows (PowerShell)
 
-1. **Install Python 3.11 or newer** from
+1. Open the GitHub repository:
+   https://github.com/sakshishivananda247-cell/sosc-challenge-2
+
+2. Click the green Code button and select Download ZIP.
+
+3. Extract the downloaded ZIP file.
+
+4. Open the extracted sosc-challenge-2 folder in File Explorer.
+
+5. **Install Python 3.11 or newer** from
    <https://www.python.org/downloads/> if it is not already installed.
    During installation, check **"Add python.exe to PATH"**.
 
-2. **Open PowerShell in this project folder.** For example, open the folder in
+6. **Open PowerShell in this project folder.** For example, open the folder in
    File Explorer, hold `Shift`, right-click in an empty area, and choose
    **"Open PowerShell window here"**. Or run:
 
@@ -46,7 +55,7 @@ tool-checking code.
    cd C:\path\to\sosc-challenge-2
    ```
 
-3. **Check that Python works:**
+7. **Check that Python works:**
 
    ```powershell
    py --version
@@ -58,7 +67,7 @@ tool-checking code.
    python --version
    ```
 
-4. **Start the local web app:**
+8. **Start the local web app:**
 
    ```powershell
    py app.py
@@ -77,7 +86,7 @@ tool-checking code.
    py -3.13 app.py
    ```
 
-5. **Open the app in your browser:**
+9. **Open the app in your browser:**
 
    <http://127.0.0.1:8000>
 
